@@ -6,7 +6,7 @@ A short architectural film and a walk through Nikopol, Ukraine, in the summer of
 
 ## Run locally
 
-Use Node.js 22 or newer and a browser with WebGL 2. With access to this private repository, run the following commands.
+Use Node.js 22 or newer and a browser with WebGL 2. Clone the repository and run the following commands.
 
 ```sh
 git clone https://github.com/Susanxiaoao/nikopol-waterfront.git
@@ -41,4 +41,4 @@ node scripts/validate-summer-comparison.mjs http://127.0.0.1:5182
 
 The browser uses paired JSON and binary exports under `public/assets/models/`. Keep the waterfront pair alongside the summer model because the moving rental boat uses both. The editable Rhino masters, original research folders and old review outputs are kept locally. All assets needed for playback are included.
 
-The historical scans and map are supplied research materials. Check the source permissions before sharing them beyond this private project.
+The historical scans and map are supplied research materials. See the [photograph catalogue](src/data/photos.json) and [cape supplement](src/data/summer-photos.json) for credits and source notes. Check the source permissions before reusing these materials.

@@ -16,7 +16,23 @@ test-results/
 !.env.example
 *.pem
 *.key
+*.p12
+*.pfx
+*.jks
+*.keystore
 .npmrc
+.netrc
+.git-credentials
+.aws/
+.ssh/
+id_rsa
+id_ed25519
+credentials*.json
+service-account*.json
+*-firebase-adminsdk-*.json
+secrets.json
+secrets.yaml
+secrets.yml
 
 # Authoring sources. Keep public/assets tracked for playback.
 *.3dm
