@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nikopol waterfront · Phase D2 comparisons</title>
+  <link rel="icon" href="data:,">
+  <style>
+    * {box-sizing:border-box}
+    :root {--ink:#203e38; --muted:#54675f; --line:#c6cbbf; --paper:#f6f4eb}
+    body {margin:0; color:var(--ink); background:var(--paper); font:14px/1.45 Arial,sans-serif}
+    main {width:min(94%, 1640px, max(880px, calc((100svh - 232px) * 16 / 9))); margin:clamp(18px,3vh,40px) auto}
+    header, figcaption, .modes, .files {display:flex; align-items:center; gap:14px}
+    header, figcaption {justify-content:space-between; flex-wrap:wrap}
+    h1 {margin:4px 0 0; font:normal clamp(28px,3vw,41px)/1.05 Georgia,serif; letter-spacing:-.03em}
+    .mark, .label {font:bold 10px/1.4 Arial,sans-serif; text-transform:uppercase; letter-spacing:.17em}
+    .mark {color:#8d5138}
+    a, button {font:inherit; color:inherit}
+    a {text-underline-offset:4px; text-decoration-color:#84978c}
+    a:hover {text-decoration-color:currentColor}
+    button {cursor:pointer; border:0; background:none; padding:0}
+    :focus-visible {outline:3px solid #aa4c2d; outline-offset:3px; z-index:1}
+    .modes {gap:0; border:1px solid var(--ink); font-size:13px}
+    .modes button {min-width:76px; padding:9px 14px}
+    .modes button + button {border-left:1px solid var(--ink)}
+    button:hover {background:#e5e8dc}
+    .modes [aria-pressed=true] {background:var(--ink); color:var(--paper)}
+    nav {display:grid; grid-template-columns:repeat(5, 1fr); border-block:1px solid var(--line); margin:20px 0 14px}
+    nav button {display:flex; align-items:center; text-align:left; padding:12px 8px; gap:10px; color:var(--muted); font-size:13px}
+    nav span {font:italic 16px Georgia,serif; color:#926047}
+    nav [aria-pressed=true] {color:var(--ink); background:#e5e8dc; box-shadow:inset 0 -3px var(--ink)}
+    figure {margin:0}
+    .plate {--edge:50%; position:relative; aspect-ratio:16/9; overflow:hidden; background:#dde1d6; isolation:isolate}
+    img, .wipe {position:absolute; inset:0; width:100%; height:100%}
+    .wipe {clip-path:inset(0 calc(100% - var(--edge)) 0 0)}
+    .label {position:absolute; top:12px; padding:6px 10px; color:white; background:rgba(24,48,45,.85)}
+    #right {right:12px}
+    #left {left:12px}
+    .rule {position:absolute; inset:0 auto 0 var(--edge); width:2px; transform:translateX(-50%); background:white; box-shadow:0 0 5px #203e3855}
+    .rule::after {content:"‹  ›"; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+      width:40px; height:40px; border-radius:50%; text-align:center; font:24px/37px Georgia,serif; white-space:pre;
+      color:var(--ink); background:var(--paper); border:1px solid white; box-shadow:0 1px 12px #18302d40}
+    input {position:absolute; inset:0 auto 0 -16px; width:calc(100% + 32px); height:100%;
+      appearance:none; -webkit-appearance:none; opacity:0; cursor:ew-resize; margin:0; touch-action:pan-y}
+    input::-webkit-slider-thumb {-webkit-appearance:none; width:32px; height:44px}
+    input::-moz-range-thumb {width:32px; height:44px; border:0}
+    input:focus-visible + .rule::after {outline:3px solid #aa4c2d; outline-offset:2px}
+    .plate[data-single] .label, .plate[data-single] .rule {display:none}
+    .plate[data-single]:focus-within {outline:3px solid #aa4c2d; outline-offset:2px}
+    figcaption {padding-top:12px; gap:6px; font-size:13px; color:var(--muted)}
+    #title {font:normal clamp(17px,1.55vw,22px)/1.3 Georgia,serif; color:var(--ink)}
+    #help {margin:5px 0 0; color:var(--muted); font-size:12px}
+    @media (max-width:820px) {
+      main {display:flex; flex-direction:column; width:92%}
+      header {margin-bottom:14px}
+      nav {order:1; grid-template-columns:repeat(2,1fr)}
+      nav button {min-height:44px; padding:8px}
+      nav button:last-child {grid-column:1/-1}
+      .label {font-size:9px; padding:4px 6px}
+      .modes {flex-grow:1; max-width:330px}
+      .modes button {flex:1}
+      figcaption {align-items:flex-start; flex-direction:column; gap:12px}
+    }
+    @media (max-width:410px) {nav {grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <div class="mark">Summer 1912 &nbsp; / &nbsp; Phase D2</div>
+      <h1>Nikopol waterfront</h1>
+    </div>
+    <div class="modes" role="group" aria-label="Rendering comparison">
+      <button data-edge="100">Before</button>
+      <button data-edge="50">Split</button>
+      <button data-edge="0">After</button>
+    </div>
+  </header>
+  <nav aria-label="Camera position">
+    <button data-caption="Historical Photo 2 viewpoint · 328401"><span>01</span>Photo 2</button>
+    <button data-caption="Khersonska Street looking toward the river"><span>02</span>Khersonska Street</button>
+    <button data-caption="Waterfront ramp at eye level"><span>03</span>Waterfront ramp</button>
+    <button data-caption="Rescue station and bathhouse from the shore"><span>04</span>Rescue station</button>
+    <button data-caption="Shipmill from the water"><span>05</span>Shipmill</button>
+  </nav>
+  <figure>
+    <div class="plate">
+      <img id="after" alt="">
+      <span class="label" id="right" aria-hidden="true">After</span>
+      <div class="wipe">
+        <img id="before" alt="">
+        <span class="label" id="left" aria-hidden="true">Before</span>
+      </div>
+      <input type="range" min="0" max="100" value="50" aria-label="Original rendering visible" aria-describedby="help">
+      <div class="rule" aria-hidden="true"></div>
+    </div>
+    <figcaption>
+      <span id="title" aria-live="polite"></span>
+      <span class="files">Full size
+        <a id="original" target="_blank" rel="noopener">Before ↗</a>
+        <a id="revised" target="_blank" rel="noopener">After ↗</a>
+      </span>
+    </figcaption>
+  </figure>
+  <p id="help">Drag across the image or use the slider’s arrow keys to compare the same camera position.</p>
+</main>
+<script>
+  const plate = document.querySelector('.plate');
+  const slider = document.querySelector('input');
+  const modes = document.querySelectorAll('.modes button');
+  const views = document.querySelectorAll('nav button');
+  function split(percent) {
+    slider.value = percent;
+    slider.setAttribute('aria-valuetext', percent + '% before, ' + (100 - percent) + '% after');
+    plate.style.setProperty('--edge', percent + '%');
+    plate.toggleAttribute('data-single', percent === 0 || percent === 100);
+    const active = percent === 0 || percent === 100 ? percent : 50;
+    for (const button of modes) button.setAttribute('aria-pressed', Number(button.dataset.edge) === active);
+  }
+  function select(view) {
+    const file = view.querySelector('span').textContent + '.jpg';
+    const title = view.dataset.caption;
+    for (const button of views) button.setAttribute('aria-pressed', button === view);
+    document.getElementById('title').textContent = title;
+    for (const [stage,link] of [['before','original'],['after','revised']]) {
+      const image = document.getElementById(stage);
+      image.alt = title + ' · ' + stage + ' Phase D2';
+      image.src = stage + '/' + file;
+      document.getElementById(link).href = image.src;
+    }
+  }
+  for (const view of views) view.onclick = () => select(view);
+  for (const button of modes) button.onclick = () => split(Number(button.dataset.edge));
+  slider.oninput = () => split(slider.valueAsNumber);
+  select(views[0]);
+  split(50);
+</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "id": "rescue-station-boat",
+  "type": "guided-boat-journey",
+  "sourcePhotoIds": [
+    "photo_02",
+    "photo_04"
+  ],
+  "departure": [
+    2,
+    0,
+    -30
+  ],
+  "route": [
+    [
+      -7,
+      0,
+      -20
+    ],
+    [
+      -24,
+      0,
+      -16
+    ],
+    [
+      -55,
+      0,
+      -15
+    ],
+    [
+      -110,
+      0,
+      -18
+    ],
+    [
+      -175,
+      0,
+      -22
+    ],
+    [
+      -220,
+      0,
+      -22
+    ],
+    [
+      -234,
+      0,
+      -22
+    ]
+  ],
+  "durationSeconds": 24,
+  "evidence": "Photo 02 supplied caption supports pleasure boat rental at the rescue station. The guided 24-second crossing to Orlov Island, landing and return are interpretive gameplay choices, not a verified historical service.",
+  "coordinates": "Three metres: Rhino (x,y,z) -> (x,z,-y). Departure Y is sampled from walking ground. Route uses source water datum Y=0."
+}

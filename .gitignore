@@ -1,0 +1,33 @@
+# Dependencies, builds and test output
+node_modules/
+dist/
+.vite/
+.venv*/
+__pycache__/
+*.py[cod]
+playwright-report/
+test-results/
+*.log
+.DS_Store
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.npmrc
+
+# Authoring sources. Keep public/assets tracked for playback.
+*.3dm
+*.3dmbak
+*.zip
+/photos/
+/source-models/
+/story_embedded_files/
+
+# Local research, exported presentation and generated review files
+/docs/local-archive/
+/docs/*.json
+/docs/*.png
+/docs/*.docx

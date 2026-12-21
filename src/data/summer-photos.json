@@ -1,0 +1,38 @@
+[
+  {
+    "id": "photo_10",
+    "lead": "331039",
+    "originalFilename": "331039 Мыс и село Никитин Рог на Днепре.jpg",
+    "sha256": "5d2057f065b5a9411bced9f55c1b646b738be3dd35c10df50526abbdcb8119a7",
+    "image": "/assets/photos/331039.jpg",
+    "originalCaption": null,
+    "filenameLabel": "Мыс и село Никитин Рог на Днепре",
+    "translation": "Cape and village of Nikitin Rog on the Dnieper",
+    "date": null,
+    "sourceUrl": "https://pastvu.com/p/331039",
+    "attribution": "Unverified; user-supplied local image.",
+    "userCoordinate": [],
+    "verificationStatus": "Local file present; filename association only; source caption and date not verified.",
+    "supportingNotes": "Matched by photograph ID to the v11 named view.",
+    "usageStatus": "Supplied for local project use.",
+    "captionSummary": "Supplied historical photograph; see filename label and source record."
+  },
+  {
+    "id": "photo_11",
+    "lead": "331043",
+    "originalFilename": "331043 Вид на мыс и село Никитин Рог.jpg",
+    "sha256": "ee5dfa0acb91f9015d171a65bedfc359a9fd6ce5a50c2d395dc43d5f120ce65e",
+    "image": "/assets/photos/331043.jpg",
+    "originalCaption": null,
+    "filenameLabel": "Вид на мыс и село Никитин Рог",
+    "translation": "View of the cape and village of Nikitin Rog",
+    "date": null,
+    "sourceUrl": "https://pastvu.com/p/331043",
+    "attribution": "Unverified; user-supplied local image.",
+    "userCoordinate": [],
+    "verificationStatus": "Local file present; filename association only; source caption and date not verified.",
+    "supportingNotes": "Matched by photograph ID to the v11 named view.",
+    "usageStatus": "Supplied for local project use.",
+    "captionSummary": "Supplied historical photograph; see filename label and source record."
+  }
+]

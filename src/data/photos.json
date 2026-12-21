@@ -1,0 +1,198 @@
+[
+  {
+    "id": "photo_01",
+    "lead": "328870",
+    "originalFilename": "328870 Вид на спасательную станцию и купальни в местечке Никополе на Днепре.jpg",
+    "sha256": "cffed9b5f58ac9219d5fc8ad43cd574e58bf5e6d7137406668526af3bfa66a9e",
+    "image": "/assets/photos/328870.jpg",
+    "originalCaption": null,
+    "filenameLabel": "Вид на спасательную станцию и купальни в местечке Никополе на Днепре",
+    "translation": "A view of the lifeguard station and swimming pools in Nikopol on the Dnieper.",
+    "date": "1907–1914",
+    "sourceUrl": "https://pastvu.com/p/328870",
+    "attribution": "Screenshot credits personal archive, postcard series; uploaded by pav78.",
+    "userCoordinate": [
+      47.554251,
+      34.408264
+    ],
+    "verificationStatus": "English page title and date range checked against photos/captions/Screenshot 2026-10-17 at 03.52.18.png. Russian label retained from supplied filename.",
+    "supportingNotes": "Handoff coordinates accepted as project data by user. Local camera mapping still requires calibration.",
+    "usageStatus": "User authorized use of supplied historical images in this local project on 18 October 2026.",
+    "captionSummary": "Supplied historical photograph; see filename label and source record.",
+    "captionScreenshot": "photos/captions/Screenshot 2026-10-17 at 03.52.18.png"
+  },
+  {
+    "id": "photo_02",
+    "lead": "328401",
+    "originalFilename": "328401 Спасательная станция и Свято-Покровский собор в местечке Никополе.jpg",
+    "sha256": "d0d15e057f476f381d21094f97f516ee075eaec9c9c591a7c25536fafd118277",
+    "image": "/assets/photos/328401.jpg",
+    "originalCaption": null,
+    "filenameLabel": "Спасательная станция и Свято-Покровский собор в местечке Никополе",
+    "translation": "Rescue station and Holy Protection Cathedral in Nikopol",
+    "date": "1910–1914",
+    "sourceUrl": "https://pastvu.com/p/328401",
+    "attribution": "Archive of the Nikopol Museum of Local History; screenshot credits uploader pav78.",
+    "userCoordinate": [
+      47.554129,
+      34.408488
+    ],
+    "verificationStatus": "English page title, date and description read from supplied source-page screenshot. Source claims attributed; no independent corroboration.",
+    "supportingNotes": "Handoff coordinates accepted as project data by user. Local camera mapping still requires calibration.",
+    "usageStatus": "User authorized use of supplied historical images in this local project on 18 October 2026.",
+    "captionScreenshot": "photos/captions/Screenshot 2026-10-17 at 05.13.50.png",
+    "captionSummary": "The supplied caption describes pleasure rowboats for rent at the rescue station and paid transport to the beach on Orlov Island. It identifies the rotunda station as a wooden building on stone pillars."
+  },
+  {
+    "id": "photo_03",
+    "lead": "335723",
+    "originalFilename": "335723 Вид на Никополь с Орлова острова.jpg",
+    "sha256": "cbf2ca8fe6cf9329a67a3331224ccaade8819ba41b1600a7a83c2837cbfb4057",
+    "image": "/assets/photos/335723.jpg",
+    "originalCaption": null,
+    "filenameLabel": "Вид на Никополь с Орлова острова",
+    "translation": "View of Nikopol from Orlov Island",
+    "date": "1910–1914",
+    "sourceUrl": "https://pastvu.com/p/335723",
+    "attribution": "Archives of the Nikopol Museum of Local History; screenshot credits uploader pav78.",
+    "userCoordinate": [
+      47.55417,
+      34.409072
+    ],
+    "verificationStatus": "English page title, date and description read from supplied source-page screenshot. Source claims attributed; no independent corroboration.",
+    "supportingNotes": "Handoff coordinates accepted as project data by user. Local camera mapping still requires calibration.",
+    "usageStatus": "User authorized use of supplied historical images in this local project on 18 October 2026.",
+    "captionScreenshot": "photos/captions/Screenshot 2026-10-17 at 05.21.55.png",
+    "captionSummary": "The caption describes the island beach, trees and shrubs, and ferry trips provided by lifeguard-station workers."
+  },
+  {
+    "id": "photo_04",
+    "lead": "328416",
+    "originalFilename": "328416 Лодочная станция и товарная пристань на Днепре в местечке Никополе.jpg",
+    "sha256": "cf553c7304ad5110ba380baa6db3639bac38fecca8ee32de825a79c80f151b0c",
+    "image": "/assets/photos/328416.jpg",
+    "originalCaption": null,
+    "filenameLabel": "Лодочная станция и товарная пристань на Днепре в местечке Никополе",
+    "translation": "A boat station and freight pier on the Dnieper in Nikopol",
+    "date": "1907–1914",
+    "sourceUrl": "https://pastvu.com/p/328416",
+    "attribution": "Archive of the Nikopol Museum of Local History; screenshot credits uploader pav78.",
+    "userCoordinate": [
+      47.554044,
+      34.40816
+    ],
+    "verificationStatus": "English page title, date and description read from supplied source-page screenshot. Source claims attributed; no independent corroboration.",
+    "supportingNotes": "Handoff coordinates accepted as project data by user. Local camera mapping still requires calibration.",
+    "usageStatus": "User authorized use of supplied historical images in this local project on 18 October 2026.",
+    "captionScreenshot": "photos/captions/Screenshot 2026-10-17 at 05.56.11.png",
+    "captionSummary": "The caption identifies the rotunda boathouse and a steamship near the freight pier."
+  },
+  {
+    "id": "photo_05",
+    "lead": "328409",
+    "originalFilename": "328409 Платные купальни на Днепре в местечке Никополе.jpg",
+    "sha256": "f8cd0dfef610edf7bb8f6ae5ee1dce5322654632ddf8cdbc8057ac92f5ecc72c",
+    "image": "/assets/photos/328409.jpg",
+    "originalCaption": null,
+    "filenameLabel": "Платные купальни на Днепре в местечке Никополе",
+    "translation": "Paid baths on the Dnieper in Nikopol",
+    "date": "1907",
+    "sourceUrl": "https://pastvu.com/p/328409",
+    "attribution": "Archive of the Nikopol Museum of Local History; screenshot credits uploader pav78.",
+    "userCoordinate": [
+      47.553841,
+      34.408117
+    ],
+    "verificationStatus": "English page title, date and description read from supplied source-page screenshot. Source claims attributed; no independent corroboration.",
+    "supportingNotes": "Handoff coordinates accepted as project data by user. Local camera mapping still requires calibration.",
+    "usageStatus": "User authorized use of supplied historical images in this local project on 18 October 2026.",
+    "captionScreenshot": "photos/captions/Screenshot 2026-10-17 at 05.56.18.png",
+    "captionSummary": "The caption describes two bathing establishments and the raised rotunda boathouse behind them."
+  },
+  {
+    "id": "photo_06",
+    "lead": "268875",
+    "originalFilename": "268875 Общий вид местечка Никополя и волнорез _косой ряж_.jpg",
+    "sha256": "a42d2e16df803a7fce2d2272cb7683f77ed3681d811067de76a742cc5ef24034",
+    "image": "/assets/photos/268875.jpg",
+    "originalCaption": null,
+    "filenameLabel": "Общий вид местечка Никополя и волнорез _косой ряж_",
+    "translation": "General view of the town of Nikopol and the Kosoy Ryazh breakwater",
+    "date": "1914",
+    "sourceUrl": "https://pastvu.com/p/268875",
+    "attribution": "Personal archive, a series of postcards; screenshot credits uploader pav78.",
+    "userCoordinate": [
+      47.549637,
+      34.408814
+    ],
+    "verificationStatus": "English page title, date and description read from supplied source-page screenshot. Source claims attributed; no independent corroboration.",
+    "supportingNotes": "Handoff coordinates accepted as project data by user. Local camera mapping still requires calibration.",
+    "usageStatus": "User authorized use of supplied historical images in this local project on 18 October 2026.",
+    "captionScreenshot": "photos/captions/Screenshot 2026-10-17 at 19.20.39.png",
+    "captionSummary": "The page calls the structure Kosoy Ryazh. Naming remains a source attribution, not a new geometric identification."
+  },
+  {
+    "id": "photo_07",
+    "lead": "328903",
+    "originalFilename": "328903 Вид на волнорез _прямой ряж_ и остров Любви.jpg",
+    "sha256": "a2f6b1711c02c7aaa13c7f6158b3673a4e2c41f4c3783f3bad332350b587d9f6",
+    "image": "/assets/photos/328903.jpg",
+    "originalCaption": null,
+    "filenameLabel": "Вид на волнорез _прямой ряж_ и остров Любви",
+    "translation": "View of the straight ridge breakwater and the Island of Love",
+    "date": "1914",
+    "sourceUrl": "https://pastvu.com/p/328903",
+    "attribution": "Archives of the Nikopol Museum of Local History; screenshot credits uploader pav78.",
+    "userCoordinate": [
+      47.549394,
+      34.408873
+    ],
+    "verificationStatus": "English page title, date and description read from supplied source-page screenshot. Source claims attributed; no independent corroboration.",
+    "supportingNotes": "Handoff coordinates accepted as project data by user. Local camera mapping still requires calibration.",
+    "usageStatus": "User authorized use of supplied historical images in this local project on 18 October 2026.",
+    "captionScreenshot": "photos/captions/Screenshot 2026-10-17 at 19.49.31.png",
+    "captionSummary": "The caption names the breakwater and Island of Love. Existing model identification uncertainty is retained."
+  },
+  {
+    "id": "photo_08",
+    "lead": "268876",
+    "originalFilename": "268876 Волнорез _косой ряж_ на Днепре возле местечка Никополя.jpg",
+    "sha256": "c91c1fe6ae2eee528bf257501b23ad16dc42c8c4d335143b3151023b1fbe4db6",
+    "image": "/assets/photos/268876.jpg",
+    "originalCaption": null,
+    "filenameLabel": "Волнорез _косой ряж_ на Днепре возле местечка Никополя",
+    "translation": null,
+    "date": null,
+    "sourceUrl": "https://pastvu.com/p/268876",
+    "attribution": "Unverified; user-supplied local image.",
+    "userCoordinate": [
+      47.5514,
+      34.4088
+    ],
+    "verificationStatus": "Local file present; filename association only; source caption and date not verified.",
+    "supportingNotes": "Handoff coordinates accepted as project data by user. Local camera mapping still requires calibration.",
+    "usageStatus": "User authorized use of supplied historical images in this local project on 18 October 2026.",
+    "captionSummary": "Supplied historical photograph; see filename label and source record."
+  },
+  {
+    "id": "photo_09",
+    "lead": "328898",
+    "originalFilename": "328898 Местечко Никополь. Волнорез _косой ряж_ напротив гостиницы Воронко.jpg",
+    "sha256": "e00988f7c432da1137f8f066baea2a82f4902be2e7b12bf58a65f4e9cd821758",
+    "image": "/assets/photos/328898.jpg",
+    "originalCaption": null,
+    "filenameLabel": "Местечко Никополь. Волнорез _косой ряж_ напротив гостиницы Воронко",
+    "translation": null,
+    "date": null,
+    "sourceUrl": "https://pastvu.com/p/328898",
+    "attribution": "Unverified; user-supplied local image.",
+    "userCoordinate": [
+      47.54834,
+      34.41003
+    ],
+    "verificationStatus": "Local file present; filename association only; source caption and date not verified.",
+    "supportingNotes": "Handoff coordinates accepted as project data by user. Local camera mapping still requires calibration.",
+    "usageStatus": "User authorized use of supplied historical images in this local project on 18 October 2026.",
+    "captionSummary": "Supplied historical photograph; see filename label and source record."
+  }
+]

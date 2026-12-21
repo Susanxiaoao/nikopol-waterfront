@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b0b">
+  <link rel="icon" href="data:,">
+  <script type="module" src="/src/story/main.ts"></script>
+  <title>Nikopol · Everyday Water</title>
+</head>
+<body>
+  <main>
+    <div id="scene" aria-label="First-person view of Nikopol"></div>
+    <svg id="eyelids" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" hidden>
+      <defs>
+        <filter id="soft-edge" x="-10%" y="-20%" width="120%" height="140%">
+          <feGaussianBlur stdDeviation="1.25"/>
+        </filter>
+      </defs>
+      <path id="upper-lid" fill="black" filter="url(#soft-edge)"/>
+      <path id="lower-lid" fill="black" filter="url(#soft-edge)"/>
+    </svg>
+    <div id="blackout" aria-hidden="true" hidden></div>
+
+    <div id="fast-forward" aria-label="Fast-forward" hidden>⏩︎</div>
+    <div id="caption" hidden>
+      <p id="caption-detail"></p>
+      <p id="caption-title"></p>
+    </div>
+    <p id="question" hidden></p>
+
+    <section id="intro" class="panel">
+      <p class="place">Nikopol</p>
+      <h1>Everyday Water</h1>
+      <button id="start" type="button">Start</button>
+      <p id="loading" role="status" hidden>Loading the story scene…</p>
+    </section>
+
+    <button id="pause" type="button" hidden>Pause</button>
+    <label id="camera-control" hidden>
+      Waterfront camera
+      <select id="waterfront-view">
+        <option value="auto">Story</option>
+        <option value="photo2">Photo 2</option>
+        <option value="photo3">Photo 3</option>
+      </select>
+    </label>
+
+    <section id="finish" class="panel" hidden>
+      <nav aria-label="After the opening">
+        <a id="explore" href="/summer.html">Explore Summer 1912</a>
+        <button id="replay" class="secondary" type="button">Replay Story</button>
+      </nav>
+    </section>
+
+    <section id="failure" class="panel" hidden>
+      <h2>The story scene couldn’t load</h2>
+      <nav aria-label="Playback recovery">
+        <button id="retry" type="button">Retry</button>
+        <a class="secondary" href="/">Explore Summer 1912</a>
+      </nav>
+    </section>
+
+    <label id="review" hidden>
+      Story time <input id="seek" type="range" min="0" step="0.01" value="0">
+      <output id="time">0.00 s</output>
+    </label>
+  </main>
+</body>
+</html>

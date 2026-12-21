@@ -1,0 +1,176 @@
+{
+  "binaryBytes": 2841720,
+  "groups": [
+    {
+      "layerIndex": 117,
+      "layer": "Modern::01 Embankment and water::01 Grassed levee",
+      "positionOffset": 0,
+      "normalOffset": 2136,
+      "indexOffset": 4272,
+      "vertices": 178,
+      "indices": 552
+    },
+    {
+      "layerIndex": 118,
+      "layer": "Modern::01 Embankment and water::02 Promenade",
+      "positionOffset": 6480,
+      "normalOffset": 14904,
+      "indexOffset": 23328,
+      "vertices": 702,
+      "indices": 1344
+    },
+    {
+      "layerIndex": 119,
+      "layer": "Modern::01 Embankment and water::03 Stone parapets",
+      "positionOffset": 28704,
+      "normalOffset": 31008,
+      "indexOffset": 33312,
+      "vertices": 192,
+      "indices": 288
+    },
+    {
+      "layerIndex": 120,
+      "layer": "Modern::01 Embankment and water::04 Outer bank",
+      "positionOffset": 34464,
+      "normalOffset": 35616,
+      "indexOffset": 36768,
+      "vertices": 96,
+      "indices": 144
+    },
+    {
+      "layerIndex": 121,
+      "layer": "Modern::01 Embankment and water::05 Riprap 0",
+      "positionOffset": 37344,
+      "normalOffset": 199836,
+      "indexOffset": 362328,
+      "vertices": 13541,
+      "indices": 66474
+    },
+    {
+      "layerIndex": 122,
+      "layer": "Modern::01 Embankment and water::05 Riprap 1",
+      "positionOffset": 628224,
+      "normalOffset": 790716,
+      "indexOffset": 953208,
+      "vertices": 13541,
+      "indices": 66474
+    },
+    {
+      "layerIndex": 123,
+      "layer": "Modern::01 Embankment and water::05 Riprap 2",
+      "positionOffset": 1219104,
+      "normalOffset": 1382916,
+      "indexOffset": 1546728,
+      "vertices": 13651,
+      "indices": 67014
+    },
+    {
+      "layerIndex": 124,
+      "layer": "Modern::01 Embankment and water::05 Riprap 3",
+      "positionOffset": 1814784,
+      "normalOffset": 1978068,
+      "indexOffset": 2141352,
+      "vertices": 13607,
+      "indices": 66798
+    },
+    {
+      "layerIndex": 127,
+      "layer": "Modern::02 Stairs and signs::07 Stair treads",
+      "positionOffset": 2408544,
+      "normalOffset": 2415744,
+      "indexOffset": 2422944,
+      "vertices": 600,
+      "indices": 900
+    },
+    {
+      "layerIndex": 128,
+      "layer": "Modern::02 Stairs and signs::08 White stair cheeks",
+      "positionOffset": 2426544,
+      "normalOffset": 2480616,
+      "indexOffset": 2534688,
+      "vertices": 4506,
+      "indices": 18528
+    },
+    {
+      "layerIndex": 129,
+      "layer": "Modern::02 Stairs and signs::09 Signposts",
+      "positionOffset": 2608800,
+      "normalOffset": 2614848,
+      "indexOffset": 2620896,
+      "vertices": 504,
+      "indices": 1440
+    },
+    {
+      "layerIndex": 130,
+      "layer": "Modern::02 Stairs and signs::10 Enamel signs",
+      "positionOffset": 2626656,
+      "normalOffset": 2627232,
+      "indexOffset": 2627808,
+      "vertices": 48,
+      "indices": 72
+    },
+    {
+      "layerIndex": 132,
+      "layer": "Modern::03 Lookout and lighting::11 Lookout ironwork",
+      "positionOffset": 2628096,
+      "normalOffset": 2671584,
+      "indexOffset": 2715072,
+      "vertices": 3624,
+      "indices": 5436
+    },
+    {
+      "layerIndex": 137,
+      "layer": "Modern::04 Streets and drainage::15 Upper ground",
+      "positionOffset": 2736816,
+      "normalOffset": 2739072,
+      "indexOffset": 2741328,
+      "vertices": 188,
+      "indices": 324
+    },
+    {
+      "layerIndex": 138,
+      "layer": "Modern::04 Streets and drainage::16 Asphalt plaza",
+      "positionOffset": 2742624,
+      "normalOffset": 2751984,
+      "indexOffset": 2761344,
+      "vertices": 780,
+      "indices": 1326
+    },
+    {
+      "layerIndex": 139,
+      "layer": "Modern::04 Streets and drainage::17 Garden edges",
+      "positionOffset": 2766648,
+      "normalOffset": 2779896,
+      "indexOffset": 2793144,
+      "vertices": 1104,
+      "indices": 1656
+    },
+    {
+      "layerIndex": 140,
+      "layer": "Modern::04 Streets and drainage::18 Storm inlet",
+      "positionOffset": 2799768,
+      "normalOffset": 2800632,
+      "indexOffset": 2801496,
+      "vertices": 72,
+      "indices": 108
+    },
+    {
+      "layerIndex": 141,
+      "layer": "Modern::04 Streets and drainage::19 Grating",
+      "positionOffset": 2801928,
+      "normalOffset": 2816040,
+      "indexOffset": 2830152,
+      "vertices": 1176,
+      "indices": 1764
+    },
+    {
+      "layerIndex": 142,
+      "layer": "Modern::04 Streets and drainage::20 Concrete covers",
+      "positionOffset": 2837208,
+      "normalOffset": 2839008,
+      "indexOffset": 2840808,
+      "vertices": 150,
+      "indices": 228
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "nikopol-waterfront",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node node_modules/vite/bin/vite.js --host 127.0.0.1",
+    "build": "node node_modules/typescript/bin/tsc --noEmit && node node_modules/vite/bin/vite.js build",
+    "preview": "node node_modules/vite/bin/vite.js preview --host 127.0.0.1",
+    "validate:browser": "node scripts/validate-browser.mjs"
+  },
+  "dependencies": {
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "@types/three": "0.183.1",
+    "node": "22.22.0",
+    "typescript": "5.9.3",
+    "vite": "6.4.4"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

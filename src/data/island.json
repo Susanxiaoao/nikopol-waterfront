@@ -1,0 +1,10 @@
+{
+  "name": "Orlov Island",
+  "landing": [-242, 0, -22],
+  "boatLanding": [-234, 0, -22],
+  "sunbath": [-280, 0, 10],
+  "sunbathRadius": 8,
+  "clearBeach": {"minX": -315, "maxX": -232, "minZ": -42, "maxZ": 40},
+  "vegetationSeed": 335723,
+  "note": "Source Orlov_1943_beach_segment meshes retained. Landing, crossing, vegetation and sunbathing are interpretive gameplay additions; the later-map outline is not verified for 1907–1914."
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "bank-photo-stop",
+    "photoId": "photo_01",
+    "localPosition": [
+      6,
+      0,
+      -4
+    ],
+    "heightMode": "ground-relative",
+    "activationRadius": 4,
+    "calibratedViewpoint": null,
+    "quaternion": null,
+    "fieldOfView": null,
+    "confidence": "Side corrected against photo 328870 and user feedback; exact camera position remains approximate",
+    "notes": "Moved from Three (3, ground, -40) to (6, ground, -4): north/left side of the rescue station when viewed from the river. Photo 328870 looks along the bank with water on the left and the station on the right. Rhino XY=(6,4); Three=(x,height,-y). Spawn moved to (13,ground,-4) for an unobstructed checkpoint approach. No source geometry changed.",
+    "exitRadius": 6,
+    "dwellSeconds": 0.35,
+    "cooldownSeconds": 2,
+    "walkSpawn": [
+      13,
+      0,
+      -4
+    ],
+    "label": "Station & bathing houses",
+    "viewTarget": [
+      -5,
+      4,
+      -35
+    ]
+  },
+  {
+    "id": "photo-stop-02",
+    "photoId": "photo_02",
+    "label": "Station & cathedral",
+    "localPosition": [
+      -5.3,
+      0,
+      -24.825
+    ],
+    "walkSpawn": [
+      -0.5,
+      0,
+      -24.825
+    ],
+    "viewTarget": [
+      5,
+      5,
+      -22
+    ],
+    "heightMode": "ground-relative",
+    "activationRadius": 1.3,
+    "exitRadius": 3,
+    "dwellSeconds": 0.35,
+    "cooldownSeconds": 2,
+    "calibratedViewpoint": null,
+    "quaternion": null,
+    "fieldOfView": null,
+    "confidence": "Manual local estimate; not a calibrated camera solution",
+    "notes": "River-stair comparison stop; original photograph is taken farther out on the water."
+  },
+  {
+    "id": "photo-stop-03",
+    "photoId": "photo_03",
+    "label": "View from Orlov Island",
+    "localPosition": [
+      -300,
+      0,
+      -22
+    ],
+    "walkSpawn": [
+      -307,
+      0,
+      -22
+    ],
+    "viewTarget": [
+      20,
+      6,
+      -22
+    ],
+    "heightMode": "ground-relative",
+    "activationRadius": 2.5,
+    "exitRadius": 4.5,
+    "dwellSeconds": 0.35,
+    "cooldownSeconds": 2,
+    "calibratedViewpoint": null,
+    "quaternion": null,
+    "fieldOfView": null,
+    "confidence": "Manual local estimate; not a calibrated camera solution",
+    "notes": "Estimated island-side viewpoint on the source Orlov beach mesh. Its later-map outline is not a calibrated historical shoreline."
+  },
+  {
+    "id": "photo-stop-04",
+    "photoId": "photo_04",
+    "label": "Boat station & freight pier",
+    "localPosition": [
+      15,
+      0,
+      -42
+    ],
+    "walkSpawn": [
+      22,
+      0,
+      -42
+    ],
+    "viewTarget": [
+      -2,
+      4,
+      -20
+    ],
+    "heightMode": "ground-relative",
+    "activationRadius": 2.5,
+    "exitRadius": 4.5,
+    "dwellSeconds": 0.35,
+    "cooldownSeconds": 2,
+    "calibratedViewpoint": null,
+    "quaternion": null,
+    "fieldOfView": null,
+    "confidence": "Manual local estimate; not a calibrated camera solution",
+    "notes": "Estimated bank-stair viewpoint, station to the left and water to the right."
+  },
+  {
+    "id": "photo-stop-05",
+    "photoId": "photo_05",
+    "label": "Paid bathing houses",
+    "localPosition": [
+      8,
+      0,
+      -60
+    ],
+    "walkSpawn": [
+      15,
+      0,
+      -60
+    ],
+    "viewTarget": [
+      -7,
+      3,
+      -30
+    ],
+    "heightMode": "ground-relative",
+    "activationRadius": 2.5,
+    "exitRadius": 4.5,
+    "dwellSeconds": 0.35,
+    "cooldownSeconds": 2,
+    "calibratedViewpoint": null,
+    "quaternion": null,
+    "fieldOfView": null,
+    "confidence": "Manual local estimate; not a calibrated camera solution",
+    "notes": "Estimated bank viewpoint beyond the baths, looking back toward the station."
+  },
+  {
+    "id": "photo-stop-06",
+    "photoId": "photo_06",
+    "label": "Waterfront & oblique breakwater",
+    "localPosition": [
+      -54,
+      0,
+      -480
+    ],
+    "walkSpawn": [
+      -47,
+      0,
+      -480
+    ],
+    "viewTarget": [
+      -70,
+      2,
+      -380
+    ],
+    "heightMode": "ground-relative",
+    "activationRadius": 2.5,
+    "exitRadius": 4.5,
+    "dwellSeconds": 0.35,
+    "cooldownSeconds": 2,
+    "calibratedViewpoint": null,
+    "quaternion": null,
+    "fieldOfView": null,
+    "confidence": "Manual local estimate; not a calibrated camera solution",
+    "notes": "Estimated bluff-side viewpoint beyond the mapped oblique breakwater. Historical name remains disputed."
+  },
+  {
+    "id": "photo-stop-07",
+    "photoId": "photo_07",
+    "label": "Breakwater & Island of Love",
+    "localPosition": [
+      -68,
+      0,
+      -550
+    ],
+    "walkSpawn": [
+      -61,
+      0,
+      -550
+    ],
+    "viewTarget": [
+      -205,
+      2,
+      -650
+    ],
+    "heightMode": "ground-relative",
+    "activationRadius": 2.5,
+    "exitRadius": 4.5,
+    "dwellSeconds": 0.35,
+    "cooldownSeconds": 2,
+    "calibratedViewpoint": null,
+    "quaternion": null,
+    "fieldOfView": null,
+    "confidence": "Manual local estimate; not a calibrated camera solution",
+    "notes": "Estimated bank viewpoint toward the bent breakwater and island candidate; identification remains uncertain."
+  },
+  {
+    "id": "photo-stop-08",
+    "photoId": "photo_08",
+    "label": "On the breakwater",
+    "localPosition": [
+      -58,
+      0,
+      -342
+    ],
+    "walkSpawn": [
+      -54,
+      0,
+      -334
+    ],
+    "viewTarget": [
+      -110,
+      1,
+      -445
+    ],
+    "heightMode": "ground-relative",
+    "activationRadius": 2.5,
+    "exitRadius": 4.5,
+    "dwellSeconds": 0.35,
+    "cooldownSeconds": 2,
+    "calibratedViewpoint": null,
+    "quaternion": null,
+    "fieldOfView": null,
+    "confidence": "Manual local estimate; not a calibrated camera solution",
+    "notes": "Interpretive stop on the mapped oblique crest. Straight/oblique identification in the photograph remains disputed."
+  },
+  {
+    "id": "photo-stop-09",
+    "photoId": "photo_09",
+    "label": "Bent breakwater panorama",
+    "localPosition": [
+      -100,
+      0,
+      -650
+    ],
+    "walkSpawn": [
+      -93,
+      0,
+      -650
+    ],
+    "viewTarget": [
+      -210,
+      1,
+      -610
+    ],
+    "heightMode": "ground-relative",
+    "activationRadius": 2.5,
+    "exitRadius": 4.5,
+    "dwellSeconds": 0.35,
+    "cooldownSeconds": 2,
+    "calibratedViewpoint": null,
+    "quaternion": null,
+    "fieldOfView": null,
+    "confidence": "Manual local estimate; not a calibrated camera solution",
+    "notes": "Estimated elevated bank viewpoint toward the bent structure. Hotel Voronko placement and the caption identification remain unresolved."
+  }
+]

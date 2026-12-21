@@ -1,0 +1,63 @@
+.scanOverlay {display:none}
+:root:has(dialog.model-comparison),body:has(dialog.model-comparison) {background:#182724}
+body:has(dialog.model-comparison) #app > :not(canvas) {visibility:hidden}
+dialog.model-comparison {
+ margin:auto 0 0;
+ width:100%;
+ max-width:none;
+ max-height:40vh;
+ padding:12px 16px;
+ outline:none;
+}
+dialog.model-comparison::backdrop {background:transparent}
+dialog.model-comparison > :not(.photoActions,img) {display:none}
+dialog.model-comparison img {
+ position:fixed;
+ left:var(--scan-x);
+ top:var(--scan-y);
+ width:var(--scan-w);
+ height:var(--scan-h);
+ max-width:none;
+ max-height:none;
+ margin:0;
+ opacity:var(--scan-opacity);
+ pointer-events:none;
+}
+dialog.model-comparison .photoActions {
+ justify-content:center;
+ align-items:center;
+ margin:0;
+ flex-wrap:wrap;
+ gap:8px;
+}
+.model-comparison .scanOverlay {
+ display:flex;
+ gap:9px;
+ align-items:center;
+ margin-right:12px;
+ font-size:14px;
+}
+.scanOverlay span {font-weight:bold;font-variant-numeric:tabular-nums}
+.scanOverlay input {accent-color:#244d40;cursor:pointer;width:clamp(88px,12vw,180px)}
+@media(max-width:950px),(max-height:600px) {
+ dialog.model-comparison {padding:7px}
+ dialog.model-comparison button {padding:7px 9px;font-size:13px}
+ .model-comparison .scanOverlay {font-size:13px;margin:0}
+}
+
+/* Long archival captions can otherwise push the compare button below the fold. */
+dialog:not(.model-comparison) .photoActions {
+ position:sticky;
+ bottom:-22px;
+ margin:12px -22px -6px;
+ padding:12px 22px;
+ flex-wrap:wrap;
+ background:#f5f3ea;
+ border-top:1px solid #d6d6c8;
+}
+@media(max-width:700px) {
+ dialog:not(.model-comparison) .photoActions {gap:6px;padding:8px 14px}
+ dialog:not(.model-comparison) button {padding:8px;font-size:13px;flex:1 0 auto}
+ dialog:not(.model-comparison) .photoActions button:first-of-type {flex-basis:100%}
+ dialog:not(.model-comparison) h2 {font-size:22px}
+}

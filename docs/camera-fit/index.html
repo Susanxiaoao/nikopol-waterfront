@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Photographs and reconstructed views · Nikopol</title>
+<link rel="icon" href="data:,">
+<style>
+ *{box-sizing:border-box}
+ body{background:#f7f4e9;color:#203a34;margin:0;font:16px/1.5 system-ui,sans-serif}
+ main{width:min(96%,1640px);margin:auto;padding:32px 1vw 72px}
+ header,section{border-top:1px solid #99aa9c;padding:22px 0}
+ header{border-top:3px solid #264f45}
+ h1,h2{font:normal clamp(34px,4vw,63px)/1.12 Georgia,serif;letter-spacing:-.03em;margin:.2em 0}
+ h2{font-size:clamp(24px,2.25vw,39px)}
+ p{max-width:82ch;margin:.6em 0 1em}
+ small,figcaption,label{font-weight:600;letter-spacing:.09em;font-size:12px;text-transform:uppercase}
+ small{color:#875034}
+ a{color:#264f45;text-underline-offset:4px}
+ select{font:inherit;max-width:100%;background:#fffdf5;color:inherit;padding:.45em;border:1px solid #99aa9c;margin-left:.4em}
+ .frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+ figure{margin:0}figcaption{margin:0 0 7px;color:#435e52}
+ img{display:block;width:100%;height:auto}
+ nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+ nav a{margin-left:auto}
+ section:target small{border-bottom:2px solid currentColor}
+ .note{color:#52635b;font-size:14px;margin-top:14px}
+ @media(max-width:790px){.frames{grid-template-columns:1fr}nav a{margin:0}select{margin-left:0}}
+</style>
+</head>
+<body><main>
+<header id="top">
+ <small>Nikopol &nbsp; / &nbsp; Dnipro waterfront &nbsp; / &nbsp; Summer 1912</small>
+ <h1>Eleven views along the river</h1>
+ <p>The camera stays at each saved Rhino location. Compare the original photograph with the former 58° walking lens and the new view fitted to the shape of the scan. Angles are visual estimates. Select any image for a closer look.</p>
+ <nav><label for="stop">Go to a view</label><select id="stop"></select><a href="../../summer.html">Explore the waterfront ↗</a></nav>
+ <p class="note">The photographs span several years. Roof forms, the far skyline beyond the survey, clothing, planting and small craft are interpretations. The game retains the modeled architecture where it differs from a print. Scans are supplied for local research use.</p>
+</header>
+<div id="plates"></div>
+<a href="#top">Back to the index ↑</a>
+</main>
+<script>
+const records=[
+ ['328870','Rescue station and bathing houses',44.5,'Follow the mast at left and the station on piles at right.'],
+ ['328401','Station and cathedral from the river',45,'Compare the cupola, the cathedral towers and the floating deck.'],
+ ['335723','Nikopol from Orlov Island',37.2,'Use the basket in the foreground and the cathedral on the right skyline.'],
+ ['328416','Boat station and freight pier',46.5,'The cupola and deck line guide the fit. The modeled station hides more of the freight pier.'],
+ ['328409','Paid bathing houses',24.7,'Compare the white end bay, the receding roof ridges and the ship beyond.'],
+ ['268875','Town and oblique breakwater',21.9,'Follow the bend in the path and the diagonal of the Kosoy Ryazh. The crest houses sit higher in the model.'],
+ ['328903','Straight breakwater and Island of Love',35.5,'Look across the level stone crown to the inlet behind the island.'],
+ ['268876','Along the breakwater',41.6,'The two washing ledges frame the long stone path.'],
+ ['328898','Breakwater panorama',31,'Follow the breakwater from the bottom left to the turn beyond the island. The modeled mills remain visible.'],
+ ['331039','Cape of Nikitin Rog',47.5,'Compare the near boulder, white cottage and bank. The high ground differs behind the cottage.'],
+ ['331043','Village footpath',45,'The carrier and pails mark the climbing path above the river.']
+];
+const folder=location.protocol==='file:'?'../../public/assets/photos/':'/assets/photos/';
+const picker=document.querySelector('#stop');
+picker.add(new Option('Choose a photograph','top'));
+for(const [id,title,fov,note] of records){
+ picker.add(new Option(id+' · '+title,id));
+ const section=document.createElement('section');
+ section.id=id;
+ section.innerHTML='<small>'+id+'</small><h2>'+title+'</h2><div class="frames"></div><p class="note">'+note+'</p>';
+ for(const [label,base] of [['Archive photograph',folder],['Before · 58° vertical','before/'],['Refitted · '+fov+'° vertical','after/']]){
+  const figure=document.createElement('figure'),url=base+id+'.jpg';
+  figure.innerHTML='<figcaption>'+label+'</figcaption><a href="'+url+'"><img src="'+url+'" alt="'+title+' · '+label+'"></a>';
+  section.querySelector('.frames').append(figure);
+ }
+ document.querySelector('#plates').append(section);
+}
+picker.onchange=()=>{location.hash=picker.value};
+function locate(){
+ const target=document.getElementById(location.hash.slice(1));
+ if(target){picker.value=target.id;target.scrollIntoView()}
+}
+addEventListener('load',locate);
+addEventListener('hashchange',locate);
+</script>
+</body></html>

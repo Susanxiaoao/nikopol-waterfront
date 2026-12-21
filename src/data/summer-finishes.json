@@ -1,0 +1,472 @@
+{
+  "66": {
+    "vertices": 2512,
+    "runs": [
+      [
+        0,
+        "leaf"
+      ],
+      [
+        344,
+        "wood"
+      ],
+      [
+        456,
+        "leaf2"
+      ],
+      [
+        628,
+        "leaf"
+      ],
+      [
+        972,
+        "wood"
+      ],
+      [
+        1084,
+        "leaf2"
+      ],
+      [
+        1256,
+        "leaf"
+      ],
+      [
+        1600,
+        "wood"
+      ],
+      [
+        1712,
+        "leaf2"
+      ],
+      [
+        2056,
+        "wood"
+      ],
+      [
+        2168,
+        "leaf"
+      ]
+    ]
+  },
+  "67": {
+    "vertices": 23270,
+    "runs": [
+      [
+        0,
+        "slab"
+      ],
+      [
+        72,
+        "plaster"
+      ],
+      [
+        156,
+        "trim"
+      ],
+      [
+        1658,
+        "glass"
+      ],
+      [
+        2018,
+        "wood"
+      ],
+      [
+        2054,
+        "shingle"
+      ],
+      [
+        13199,
+        "slab"
+      ],
+      [
+        13235,
+        "plaster"
+      ],
+      [
+        13319,
+        "trim"
+      ],
+      [
+        14533,
+        "glass"
+      ],
+      [
+        14821,
+        "wood"
+      ],
+      [
+        22502,
+        "roof"
+      ],
+      [
+        22538,
+        ""
+      ],
+      [
+        22574,
+        "paired chimney, window hoods and corner pilasters"
+      ]
+    ]
+  },
+  "68": {
+    "vertices": 66564,
+    "runs": [
+      [
+        0,
+        "iron"
+      ],
+      [
+        1750,
+        "metal"
+      ],
+      [
+        25585,
+        "trim"
+      ],
+      [
+        38977,
+        "glass"
+      ],
+      [
+        42577,
+        "church"
+      ],
+      [
+        66528,
+        "slab"
+      ]
+    ]
+  },
+  "69": {
+    "vertices": 10036,
+    "runs": [
+      [
+        0,
+        "roof"
+      ],
+      [
+        150,
+        "pale"
+      ],
+      [
+        514,
+        "wood"
+      ],
+      [
+        2912,
+        "iron"
+      ],
+      [
+        4826,
+        "roof"
+      ],
+      [
+        4976,
+        "horse"
+      ],
+      [
+        5704,
+        "wood"
+      ],
+      [
+        8016,
+        "iron"
+      ],
+      [
+        10026,
+        "trim"
+      ]
+    ]
+  },
+  "70": {
+    "vertices": 25721,
+    "runs": [
+      [
+        0,
+        "Stone plinth"
+      ],
+      [
+        36,
+        "Rendered wall"
+      ],
+      [
+        72,
+        "Moulded string course"
+      ],
+      [
+        216,
+        "Corner pier"
+      ],
+      [
+        288,
+        "Recessed end door"
+      ],
+      [
+        324,
+        "Door casing"
+      ],
+      [
+        396,
+        "Hood"
+      ],
+      [
+        432,
+        "Recessed end door"
+      ],
+      [
+        468,
+        "Door casing"
+      ],
+      [
+        540,
+        "Hood"
+      ],
+      [
+        576,
+        "roof"
+      ]
+    ]
+  },
+  "71": {
+    "vertices": 25008,
+    "runs": [
+      [
+        0,
+        "leaf"
+      ],
+      [
+        1488,
+        "wood"
+      ],
+      [
+        2328,
+        "leaf"
+      ]
+    ]
+  },
+  "168": {
+    "vertices": 1772,
+    "runs": [
+      [
+        0,
+        "Nikitin Rog"
+      ],
+      [
+        762,
+        "Cape gardens"
+      ],
+      [
+        1700,
+        "Bank masonry"
+      ]
+    ]
+  },
+  "173": {
+    "vertices": 10034,
+    "runs": [
+      [
+        0,
+        "Timber skiff 04"
+      ],
+      [
+        537,
+        "Timber skiff 07"
+      ],
+      [
+        1074,
+        "Timber skiff 08"
+      ],
+      [
+        1611,
+        "Timber skiff 10"
+      ],
+      [
+        2148,
+        "Timber skiff 11"
+      ],
+      [
+        2685,
+        "Paid baths"
+      ],
+      [
+        3001,
+        "Seasonal bath roof"
+      ],
+      [
+        4013,
+        "Timber skiff 06"
+      ],
+      [
+        4550,
+        "Timber skiff 09"
+      ],
+      [
+        5087,
+        "Timber skiff 05"
+      ],
+      [
+        5624,
+        "328416"
+      ],
+      [
+        6161,
+        "Masted tender 03"
+      ],
+      [
+        6740,
+        "Timber skiff 02"
+      ],
+      [
+        7277,
+        "Mooring post"
+      ],
+      [
+        7452,
+        "Hemp painter"
+      ],
+      [
+        7627,
+        "Mooring post"
+      ],
+      [
+        7977,
+        "Hemp painter"
+      ],
+      [
+        8423,
+        "328409"
+      ]
+    ]
+  },
+  "175": {
+    "vertices": 6270,
+    "runs": [
+      [
+        0,
+        "Gabled bluff houses and eaves"
+      ],
+      [
+        882,
+        "Bank masonry"
+      ],
+      [
+        990,
+        "328409"
+      ],
+      [
+        2262,
+        "328416"
+      ],
+      [
+        3534,
+        "Shore landing"
+      ],
+      [
+        6174,
+        "Bluff skyline"
+      ]
+    ]
+  },
+  "177": {
+    "vertices": 3500,
+    "runs": [
+      [
+        0,
+        "Orlov beach"
+      ],
+      [
+        2780,
+        "Orlov"
+      ]
+    ]
+  },
+  "178": {
+    "vertices": 5664,
+    "runs": [
+      [
+        0,
+        "Upper bank garden line behind the stone wall"
+      ],
+      [
+        2980,
+        "Far river"
+      ],
+      [
+        3517,
+        "Swimmers landing"
+      ],
+      [
+        5128,
+        "Low bathing stage and channel marks"
+      ]
+    ]
+  },
+  "182": {
+    "vertices": 1237,
+    "runs": [
+      [
+        0,
+        "Low outcrops at the washing ledges"
+      ],
+      [
+        700,
+        "Pryamoy"
+      ]
+    ]
+  },
+  "209": {
+    "vertices": 1478,
+    "runs": [
+      [
+        0,
+        "Freight_shed_roof"
+      ],
+      [
+        6,
+        "Freight_pier_shed"
+      ],
+      [
+        42,
+        "Freight_pier_pile"
+      ],
+      [
+        1442,
+        "Freight_pier_main_deck"
+      ]
+    ]
+  },
+  "210": {
+    "vertices": 724,
+    "runs": [
+      [
+        0,
+        "Steamship_mast_-24"
+      ],
+      [
+        175,
+        "Steamship_mast_-46"
+      ],
+      [
+        350,
+        "Steamship_funnel"
+      ],
+      [
+        525,
+        "Steamship_upper_deck"
+      ],
+      [
+        561,
+        "Steamship_white_superstructure"
+      ],
+      [
+        597,
+        "Steamship_deck"
+      ],
+      [
+        633,
+        "Steamship_NURBS_hull"
+      ]
+    ]
+  }
+}
